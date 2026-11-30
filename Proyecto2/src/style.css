@@ -1,0 +1,8 @@
+ul{
+    list-style: none;
+}
+li{
+    background-color: red;
+    margin: 5px;
+    padding: 5px;
+}
